@@ -1,0 +1,4 @@
+kanren==0.3.0
+multipledispatch==1.0.0
+toolz==1.2.0
+unification==0.3.1
