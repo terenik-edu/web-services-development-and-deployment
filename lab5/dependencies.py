@@ -26,10 +26,24 @@ facts(
 )
 
 EXPECTED = {
-    "frontend": {"api_gateway", "order_service", "inventory_service", "payment_service",
-                 "database", "auth_service"},
-    "auth_service": {"payment_service", "order_service", "api_gateway", "frontend"},
-    "order_service": {"inventory_service", "payment_service"},
+    "frontend": {
+        "api_gateway",
+        "order_service",
+        "inventory_service",
+        "payment_service",
+        "database",
+        "auth_service"
+    },
+    "auth_service": {
+        "payment_service",
+        "order_service",
+        "api_gateway",
+        "frontend"
+    },
+    "order_service": {
+        "inventory_service",
+        "payment_service"
+    },
 }
 
 
